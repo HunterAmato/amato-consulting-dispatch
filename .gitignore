@@ -1,0 +1,20 @@
+# Runtime contents do not belong in the source repository.
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.jsonl
+*.part
+*.tmp
+mail/
+state/
+from you/
+STATUS.md
+FOR YOU.md
+dispatch/python.txt
+PAUSE
+PAUSE_*
+.DS_Store
+Thumbs.db
+*.skill

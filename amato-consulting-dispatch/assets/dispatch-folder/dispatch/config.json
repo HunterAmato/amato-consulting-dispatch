@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "brand": "Amato Consulting Dispatch",
+  "show_credit": true,
+  "threads": {},
+  "poll_seconds": 30,
+  "settle_seconds": 30,
+  "reply_wait_hours": 6,
+  "batch_seconds": 0,
+  "retry_after_failure_seconds": 300,
+  "user_outbox": "",
+  "directive_hold_seconds": 0,
+  "start_check_minutes": 10,
+  "start_open_minutes": 2,
+  "busy_seconds": 180,
+  "unconfirmed_release_minutes": 60,
+  "codex_sessions": "",
+  "toasts": true
+}

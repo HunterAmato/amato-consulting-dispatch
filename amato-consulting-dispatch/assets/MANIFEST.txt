@@ -1,0 +1,17 @@
+# SHA-256 of every file in dispatch-folder, for checking a byte-for-byte copy.
+# Paths are relative to dispatch-folder; on Windows read "/" as "\".
+
+a03caaf901d63ce14d3415fc422ef6234a0a8d27df0949915a034155d9020143  COORDINATOR.md
+fce0a85c2f5955388fb5831a960cfc361da400ea143595d667e34de5adb732dc  Check the setup.cmd
+c6dcec07771eb261eac8e6a1d16644735b692d95967dce45f28bb2f012858503  LICENSE
+a26175b0ce1eba612c427f1c525c0e8668f00837d1270cec27a2d0f2afd46711  README.md
+93ca0578e8cb4aa4f8d6bb38d2a08ad666436ac70e02da585d866e4366dfe8c0  Send a test ping.cmd
+8e177f13bd7ba0582067966ea5c7503d1d866d5983103724a18fb74b40962ba5  Start Amato Consulting Dispatch.cmd
+d2fbf24a8129affbbed81e70c507aa6d7a40272df958e191e9da5c3d046c6e2b  Start at sign-in (optional).cmd
+7281ffcfbafd932ea2819a0acc68c8dea6e621443a4ddf0160bd759948cdefef  THREAD RULES.md
+f7d015239356bab5f25498ee0e282a1b40630c5d091061c9b9b9d9cda26623e8  TROUBLESHOOTING.md
+3ab92f18682957295321fba3bb792d23a1172a77c956094c5e2bab7738d6814b  dispatch/config.json
+e0809d063e82bd6001cce680c654acafa1bac0b6dd0605f153ad782fb4b4c813  dispatch/dispatch.py
+7aada8181c3c4e8cde629412187f1320325d996b5ac9fc54a94bf6ba4169e4c0  dispatch/messages.py
+298c2baadf4877ebe6ec218adf18d1bc403625b76b1429ac2372d17a27de63db  dispatch/selftest.py
+51212d541ae11ea7b96e74fdb33b67d87494844c593e2d33de0edbdce2e1d173  dispatch/send.py

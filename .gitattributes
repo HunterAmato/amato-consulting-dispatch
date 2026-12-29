@@ -1,0 +1,3 @@
+# Preserve exact packaged bytes; Windows command files deliberately use CRLF.
+* -text
+amato-consulting-dispatch/assets/dispatch-folder/*.cmd whitespace=cr-at-eol
